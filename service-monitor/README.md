@@ -29,8 +29,8 @@ I built this project to practice Bash scripting and automation with cron.
 You need a Linux host with Bash, cron and systemd.
 
 ```bash
-git clone https://github.com/hussein-alattas/automation.git
-cd automation/service-monitor
+git clone https://github.com/Hussein-Alattas/Automation.git
+cd Automation/service-monitor
 chmod +x monitor-service.sh
 ./monitor-service.sh nginx
 ```
@@ -60,7 +60,7 @@ systemctl list-units --type=service
 Open the schedule with `crontab -e` and add this line. Change `/path/to` to your folder, and `nginx` to your service.
 
 ```
-* * * * * /path/to/automation/service-monitor/monitor-service.sh nginx >> /path/to/automation/service-monitor/status.log 2>&1
+* * * * * /path/to/Automation/service-monitor/monitor-service.sh nginx >> /path/to/Automation/service-monitor/status.log 2>&1
 ```
 
 To check more services, add one line for each.
